@@ -1,0 +1,6 @@
+{
+  "name": "Flappy Bird",
+  "description": "Game Flappy Bird dengan kontrol penerbangan stabil dan bentuk burung aerodinamis bersayap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
